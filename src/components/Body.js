@@ -2,7 +2,7 @@ import React from 'react'
 import Sidebar from './Sidebar'
 import VideoContainer from './VideoContainer'
 import ButtonList from './ButtonList'
-
+import { Outlet } from 'react-router-dom'
 const Body = () => {
   return (
     <div className='flex'>
@@ -15,7 +15,7 @@ const Body = () => {
         <ButtonList />
 
         <div className="mt-3 px-4">
-          <VideoContainer />
+          <Outlet />
         </div>
       </div>
     </div>
